@@ -5,10 +5,10 @@
 **Український переклад меню, HUD, налаштувань і гоночної термінології**
 
 [![Останній реліз](https://img.shields.io/github/v/release/Evgeniy955/LeMansUltimate-UA?display_name=tag&style=for-the-badge)](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/latest)
-![Гра](https://img.shields.io/badge/цільова_версія_LMU-1.4.3-168fff?style=for-the-badge)
+![Гра](https://img.shields.io/badge/цільова_версія_LMU-Steam%20build%2027233001-168fff?style=for-the-badge)
 ![Платформа](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 
-### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/download/v0.4.9/LMU-UA-Launcher-0.4.9.exe)
+### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/download/v0.4.10/LMU-UA-Launcher-0.4.10.exe)
 
 [Переглянути всі версії та нотатки до релізів](https://github.com/Evgeniy955/LeMansUltimate-UA/releases)
 
@@ -44,8 +44,8 @@
 
 | Компонент | Версія |
 |---|---:|
-| Le Mans Ultimate | 1.4.3 |
-| Останній опублікований інсталятор | 0.4.9 |
+| Le Mans Ultimate | Steam build 27233001 |
+| Останній опублікований інсталятор | 0.4.10 |
 | Операційна система | Windows |
 | Мовний слот у Steam | Polish |
 
