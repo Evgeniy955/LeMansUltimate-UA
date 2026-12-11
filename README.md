@@ -4,7 +4,7 @@
 
 **Український переклад меню, HUD, налаштувань і гоночної термінології**
 
-[![Останній реліз](https://img.shields.io/github/v/release/Evgeniy955/LeMansUltimate-UA?display_name=tag&style=for-the-badge)](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/latest)
+[![Останній реліз](https://img.shields.io/badge/release-v0.5.1-orange?style=for-the-badge)](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/latest)
 ![Гра](https://img.shields.io/badge/цільова_версія_LMU-Steam%20build%2027233001-168fff?style=for-the-badge)
 ![Платформа](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 
