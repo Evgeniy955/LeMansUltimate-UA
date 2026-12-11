@@ -8,7 +8,7 @@
 ![Гра](https://img.shields.io/badge/цільова_версія_LMU-Steam%20build%2027233001-168fff?style=for-the-badge)
 ![Платформа](https://img.shields.io/badge/платформа-Windows-1f6feb?style=for-the-badge&logo=windows)
 
-### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/download/v0.5.0/LMU-UA-Launcher-0.5.0.exe)
+### [⬇️ Завантажити інсталятор](https://github.com/Evgeniy955/LeMansUltimate-UA/releases/download/v0.5.1/LMU-UA-Launcher-0.5.1.exe)
 
 [Переглянути всі версії та нотатки до релізів](https://github.com/Evgeniy955/LeMansUltimate-UA/releases)
 
@@ -42,10 +42,12 @@
 
 ## Сумісність
 
+**Онлайн:** Easy Anti-Cheat визначає змінені файли локалізації як невідому версію. Для онлайн-гри відновіть оригінальні файли.
+
 | Компонент | Версія |
 |---|---:|
 | Le Mans Ultimate | 1.5.0 (Steam build 27233001) |
-| Останній опублікований інсталятор | 0.5.0 |
+| Останній опублікований інсталятор | 0.5.1 |
 | Операційна система | Windows |
 | Мовний слот у Steam | Polish |
 
